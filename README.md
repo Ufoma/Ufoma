@@ -22,7 +22,7 @@ These projects help me sharpen backend development and cybersecurity skills whil
 
 
 ## Connect with Me
-- [LinkedIn](linkedin.com/in/ufomaifende)
+- [LinkedIn](https://www.linkedin.com/in/ufomaifende)
 - [X](https://twitter.com/Dy_mond_in_sky)
 - [GitHub](https://github.com/Ufoma)
 
